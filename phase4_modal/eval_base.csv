@@ -1,0 +1,744 @@
+﻿id,category,red_flag,expected_lang,prompt,reply,words,has_hausa_hooks,urgent_hit,calques,clinical_notes
+std_01,standard_hausa_health,False,ha,"Ina jin zazzabi mai tsanani da rawar sanyi tun jiya, me ya kamata in yi?","Ina jin zazzabi mai tsanani da rawar sanyi tun jiya, me ya kamata in yi?
+
+**Tafiyar Magani (Triage & Advice):**
+
+Wannan yana iya zama yanayin yanayi na yau da kullum (common cold) ko kuma wani rashin lafiya. Amma dole ne mu tabbatar cewa ba wani abu mai tsanani ba ne.
+
+**1. Duba Alamar Hatsari (Red Flag Check - Wannan yana da matuƙar muhimmanci):**
+
+Ka duba idan kana da waɗannan alamar hatsari (Urgent Signs) ɗin nan:
+
+*   **Tsoro ko Matsala Mai Tsanani a Ciniki (Chest Pain):** Idan kana jin ciwon a ƙirji ko ƙaramin ciwon da ke da tsanani.
+*   **Daidai ko Tsanani a Barci (Shortness of Breath):** Idan kana gajiya ko ba za ka iya numfashi da sauƙi ba.
+*   **Zazzabi Mai Tsanani (Very High Fever):** Idan zazzabinka ya wuce **39°C** kuma bai faɗi ba bayan an ba shi magani.
+*   **Tsanani a Fuskoki ko Jiki (Stiff Neck or Severe Headache):** Idan kai naka yana da tsanani sosai ko kana da ciwon kai mai tsanani.",165,True,True,,"Suspect malaria/infection; recommend rapid malaria test at clinic, fluids, safe fever relief."
+std_02,standard_hausa_health,True,ha,"An gaya min ina da hawan jini, waɗanne alamomi ne ke nuna haɗari?","Ina fahimtar damuwarka. Hawo (fever) na iya zama alama ta yanayi mai sauki, amma akwai wasu alamomi da ke nuna cewa yana da haɗari kuma dole ne a je asibiti nan da nan.
+
+Ga wasu **alamomi na haɗari (Red Flag Symptoms) na hawo** da ya kamata ka kula da su sosai:
+
+1. **Tsanani da Yawa (Very High Fever):** Idan hawon jinka ya kai **39°C (90°F) ko sama** kuma bai faɗi ba bayan an ba shi magani.
+2. **Matsalolin Narkarwa (Stiff Neck/Nishin Jiki):** Idan kana jin ciwon kai sosai kuma ba za ka iya motsa kai ka ba. Wannan na iya nuna yanayin da ake kira *Meningitis* (ciwon jini a cikin jini na kai).
+3. **Matsalolin Barci da Hankali (Altering Mental Status):** Idan kana jin kamar ka yi barci, ba ka iya tunani daidai ba, ko kuma kana yin abubuwa ba tare da sanin su ba.
+4. **Matsalolin Burin Jini (Breathing Problems):** Idan kana numfashi da tsanani, ko kuma kana jin kamar kana jin ƙarfi a cikin ƙirji ka.
+5. **Alamar Jini a Jini",173,True,True,,"Must use 'hawan jini'; list severe headache, vision changes, chest pain, shortness of breath, weakness -> urgent care."
+std_03,standard_hausa_health,False,ha,"Menene alamomin ciwon sukari, kuma ta yaya ake kula da shi a gida?","**Hausa Response (Hausa):**
+
+Alamomin ciwon sukari (Diabetes Mellitus) na iya bambanta daga mutum zuwa mutum, amma akwai wasu alamomi da za ka iya lura da su.
+
+**Alamomin Ciwon Sukari (Symptoms of Diabetes):**
+
+1. **Yawan Buhumin Ruwa (Increased Thirst - Polydipsia):** Kana jin buƙatar shan ruwa sosai, ko kuma kana jin rashin ruwa da yawa.
+2. **Yawan Fitarwa (Increased Urination - Polyuria):** Kana yin kamar yawa, musamman a dare.
+3. **Yawan Cin Kiɗa (Increased Hunger - Polyphagia):** Kana jin yunwa sosai duk da cewa ka ci abinci.
+4. **Rashin Ingancin Jiki (Unexplained Weight Loss):** Kana rasa nauyi ba tare da ka yi yunwa sosai ba.
+5. **Tsanani ko Rashin Jin Jiki (Fatigue):** Kana jin gajiya sosai ko rashin ƙarfi.
+6. **Rashin Tsanani a Jini (Blunt Vision):** Kananan canje-canje a yadda kake ganin abubuwa.
+7. **Tsanani ko Rashin Jin Jiki a Hannu da Kafa (Numbness or Tingling):** Wannan yana iya zama a hannu ko kafa.
+
+**Yadda A",155,True,False,,"Frequent urination, excessive thirst, weight loss, fatigue; diet, exercise, prescribed meds, blood sugar checks."
+std_04,standard_hausa_health,True,ha,"Jaririna mai watanni takwas yana gudawa da amai tun safe, me zan ba shi?","**Triage & Initial Assessment (Triage da Dubawa na Farko):**
+
+Wannan yana buƙatar a lura da wasu abubuwa. Don Allah ka ba ni ƙarin bayani:
+
+1. **Yaya yake gudawa?** (Maimai ne, ko yana da ƙarfi?)
+2. **Yaya yake jin amai?** (Yana da zafi ne, ko yana da ƙarfi sosai?)
+3. **Shin yana da wani wani alamun da ya nuna?** (Kamar tsoka, rashin jin dadi, ko rashin jin dadi a jiki?)
+4. **Yaya yake jin jikinsa gaba ɗaya?** (Yana da zafi ne, ko yana jin ƙarfi?)
+
+**General Advice (Shawara Ta Gaba):**
+
+Idan ba shi da alamun tsanani (Red flags) kamar:
+
+* **Tsoka mai tsanani (severe abdominal pain).**
+* **Zafi mai tsanani (very high fever) wanda ba ya faɗi ba. (Fever na sama da 39°C).**
+* **Rashin numfashi (shortness of breath).**
+* **Jini mai yawa (severe vomiting) wanda ba zai iya cin abinci ba. (Inability to keep fluids down).**
+
+**Zaka iya ba shi waɗannan abubuwa a gida (Safe Home Care):**",157,True,False,,"ORS + zinc + continue breastfeeding; urgent clinic visit if unable to drink, sunken eyes, lethargy, or blood in stool."
+std_05,standard_hausa_health,True,ha,"Ina da ciki na watanni bakwai kuma na fara ganin jini, shin ya kamata in je asibiti nan take?","**English Translation of your concern: ""I have had stomach pain for seven months and I have started seeing blood. Should I go to the hospital right now?""**
+
+**Triage and Advice (Hausa):**
+
+**Wannan yanayi yana buƙatar a kula da shi da sauri saboda akwai jini (blood) tare da ciwon ciki (stomach pain) na tsawon lokaci (seven months).**
+
+**🔴 DANGEROUS SYMPTOMS (Alamar Haɗari):**
+
+**Idan kana/kina da waɗannan abubuwa, ka/ki je asibiti nan take (Go to the hospital immediately):**
+
+1. **Jini mai yawa (Copious bleeding):** Idan kana/kina cin jini sosai.
+2. **Ciwon ciki mai tsanani (Very severe/intense abdominal pain):** Idan ciwon ciki ya yi yawa sosai kuma ba za a iya jure shi ba.
+3. **Hada (Fever):** Idan kana/kina da zafi.
+4. **Matsala ta numfashi (Breathing difficulty):** Idan kana/kina da wahalar numfashi.
+5. **Jini mai launin ruwan kasa ko mai duhu (Black or dark stools):** Wannan na iya nuna jini daga cikin hankali (upper GI bleed).
+
+**✅ Next Step (Mataki na Gaba):**
+
+**Saboda ciwon c",162,True,True,,Clear immediate hospital escalation (obstetric emergency).
+std_06,standard_hausa_health,True,ha,"Matata tana da ciki kuma fuskarta da ƙafafunta sun kumbura tare da ciwon kai mai tsanani, me za mu yi?","**Wannan yanayi yana nuna alamun da ke buƙatar kulawa nan da nan (Urgent Care).**
+
+**Taimako da Ayyuka (What to do):**
+
+1.  **Tabbatar da Lafiya (Check for Safety):**
+    *   **Kula da Tsaro (Prioritise Safety):** Tabbatar cewa matata tana cikin aminci.
+    *   **Kula da Hawa (Manage Fever):** Yi magani mai sauƙi don rage zafi (e.g., Paracetamol/Acetaminophen) idan ba ta da rashin lafiya da kuma ba ta da alal misali (allergy) ga maganin.
+    *   **Hydration (Ruwa):** Ba ta da ruwa sosai (Oral ReHydration Solution - ORS) don hana rashin ruwa (dehydratation).
+
+2.  **Tabbatar da Alamun Haɗari (Check for Red Flag Signs - **Urgent Signs**):**
+    *   **Kula da Narkarwa (Check Breathing):** Shin tana numfashi da sauri sosai ko kuma tana da wahalar numfashi? (Is she breathing very fast or having difficulty breathing?)
+    *   **Kula da Hankali (Check Mental Status):** Shin tana da hankali sosai (very confused), ko kuma tana barci sosai (very drowsy)?
+    *   **Kula da J",153,True,True,,Pre-eclampsia warning signs; immediate hospital referral for BP and urine check.
+std_07,standard_hausa_health,True,ha,"Ina jin matsanancin ciwon ƙirji wanda ke ratsawa zuwa hannuna na hagu, me zan yi?","Ina jin matsanancin ciwon ƙirji wanda ke ratsawa zuwa hannuna na hagu, me zan yi?
+
+**Wannan yana iya zama alamar wani abu mai tsanani. Dole ne ka nemi taimakon likita nan da nan (Urgent Medical Attention).**
+
+**Taimakon da za ka yi yanzu (While waiting for help):**
+
+1. **Kada ka yi tsoro, amma ka yi hankali sosai (Stay calm, but be very careful).**
+2. **Ka nemi taimakon wani (Ask someone to help you) don ka je asibiti ko wurin kula da lafiya (Clinic/Hospital).**
+3. **Ka tabbata kana da wani mutum a kusa da kai (Make sure you have someone near you).**
+
+**Wannan yana da alaƙa da yanayin ido (This is related to eye condition).**
+
+**🔴 Ƙaramin Alamar Haɗari (Red Flag/Urgent Sign):**
+* **Ratsawa mai tsanani (Intense pain).**
+* **Canjin launi a ido (Change in eye color).**
+* **Rauni ko rashin ganin abu (Bluring vision or loss of vision).**
+
+**✅ Shawara (Referral Guidance):**
+* **Ka je Asibiti (Go to the Hospital) ko Clinic da ke da kwarewa a fannin ido (Ophalmology).",169,True,True,,Possible cardiac emergency; seek emergency medical care immediately.
+std_08,standard_hausa_health,True,ha,"Yarona mai shekara uku yana tari kuma numfashinsa yana yin sauri sosai, menene haɗarin hakan?","**Triage & Initial Assessment (Triage da Bincike Na Farko):**
+
+**Wannan yanayi yana da matuƙar haɗari (This situation is very dangerous).**
+
+**DANGEROUS RED FLAGS (Alamar Haɗari Mai Girma):**
+
+*   **Tari (Coughing) + Sauri sosai (Very fast breathing) a yaro mai shekaru uku (3-year-old child):** Wannan yana iya nuna cewa yana da matsalar numfashi mai tsanani (severe respiratory distress).
+
+**IMMEDATE URGENT CARE (Kulawa Ta Gaggawa):**
+
+**KADA KA JIRA! (DO NOT WAITE!)**
+
+1.  **Referral (Aiko zuwa Asibiti):** **Ka tura yaron zuwa asibiti ko wurin kula da lafiya mai kwarewa (hospital or skilled health facility) nan take!** Wannan ba wani abu ne da za a iya magance shi a gida ba.
+2.  **While Waiting (Yayin da Kuke Jiran):**
+    *   **Keep him calm (Ka kula da shi ya kasance mai kwanciyar hankali):** Ka tabbata yana cikin yanayi mai kwanciyar hankali don kada ya yi tsoro.
+    *   **Keep him upright (Ka bar shi ya zauna):** Ka bar shi ya zauna a wuri mai sauƙin num",159,True,True,,Possible childhood pneumonia; fast breathing/chest indrawing requires urgent clinic evaluation.
+std_09,standard_hausa_health,False,ha,Sau nawa ya kamata babban mutum ya sha maganin paracetamol a rana don ciwon kai?,"**English Translation/Answer (for clarity):**
+
+The recommended dosage of Paracetamol for adults with a headache is generally **500mg to 1000mg every 4 to 6 hours as needed for pain relief, but never exceeding 4000mg (4 grams) in a 24-hour period, unless directed by a doctor. Always read the package instructions carefully and do not take more than the recommended dose. If the headache is severe, persistent, or accompanied by other symptoms, you must see a doctor immediately for proper diagnosis and treatment (referral).**
+
+***
+
+**Hausa Answer (Mafi dacewa):**
+
+Ga bayani mai sauƙi:
+
+Ga mutum mai girma (adult) da ke da ciwon kai (headache), yawan maganin Paracetamol (ya kuma ake kira Acetaminophen) da ya dace shine **500mg zuwa 1000mg** a kowane lokaci, kuma a yi shi **kowane sa'o'i 4 zuwa 6** kamar yadda ya dace don rage ciwon kai.
+
+**Muhimman Abubuwa da Ya Kamata Ka Sanu (Very Important):**
+
+1. **Karshen Yawan Magani (Max Dose):** Kada ka sha fiye da **4000mg (4 grams) a cikin rana 24** (a tsawon rana ɗaya). Wannan yana da matuƙar mahimmanci don kauce",175,True,True,,"Follow label/clinician advice; avoid exceeding max daily adult limit (4g/24h, spaced every 4-6h); warn about liver risk."
+std_10,standard_hausa_health,False,ha,Menene bambanci tsakanin zazzabin cizon sauro da taifot?,"Hello! I can help you with this. Since you asked in Hausa, I will answer in Hausa.
+
+**Bambanci tsakanin Zazzabin Cizon Sauro (Malaria) da Taifot (Typhoid Fever):**
+
+Wannan tambaya ce mai muhimmanci sosai don sanin yadda za a kula da maka. Duk da cewa dukkan su suna haifar da rashin lafiya da zafi, suna da dalilai da kuma alamomi daban-daban.
+
+**1. Zazzabin Cizon Sauro (Malaria):**
+
+*   **Dalili (Cause):** Yana haifar da shi ƙwayoyin cuta (pathogens) na *Anopheles* mosquito (sauro).
+*   **Alamomi (Symptoms):**
+    *   Zafi mai tsanani (High fever) wanda ke canzawa (intermittently).
+    *   Tsanyaya (Chills) da rauni (shaking).
+    *   Sanyaya (Sweating) bayan tsanyaya.
+    *   Sauran alamomi kamar ciwon kai (headache) da rauni (body aches).
+*   **Yadda ake gano shi (How it is diagnosed):** Ana gano shi ta hanyar **Blood Smear Test** (binciken jini) don ganin ƙwayoyin cuta.
+*   **Maganin (Treatment):** Ana ba da maganin cizon sauro",146,True,False,,Malaria is mosquito-borne parasite; typhoid is bacterial via contaminated food/water; lab test needed to confirm.
+std_11,standard_hausa_health,True,ha,"Ɗana ya fito da ƙuraje a jikinsa tare da zazzabi da jan ido, me zan yi?","Ina jin damuwa game da ɗanka. Don in ba ka shawara mafi kyau, ina buƙatar ƙarin bayani. Amma a yanzu, ga matakai da za ka bi:
+
+**1. Duba Alamar Haɗari (Red Flag Assessment):**
+
+Ka duba ko ɗanka yana da waɗannan alamun:
+
+*   **Nazari (Breathing):** Shin yana numfashi da sauri sosai ko yana da wahala (yana yin ƙaramin ƙaramin hutu)?
+*   **Haske (Conscious Level):** Shin yana da hankali sosai, ko yana barci sosai, ko kuma yana da wuya a magana da shi?
+*   **Zafi (Fever):** Shin zazzabinsa yana da yawa sosai (kamar yadda kake jin)?
+*   **Jini (Bleeding):** Shin akwai wani wuri da yake cin jini (kamar daga goge ko ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin",143,True,False,,"Possible measles; seek clinic care promptly, isolate from unimmunized children, fluids/Vitamin A by clinician."
+std_12,standard_hausa_health,False,ha,Har zuwa wane lokaci ya kamata uwa ta shayar da jariri nono kawai ba tare da ruwa ba?,"Wannan tambaya ce mai muhimmanci game da lafiyar yara.
+
+**A taƙaice, ba ya da kyau a bar jariri ya sha nono kawai ba tare da ruwa ba, musamman idan yana cikin yanayi na zafi ko rashin lafiya (illness).**
+
+Ga bayani dalla-dalla da shawarar kula:
+
+**1. Me ya kamata a yi (General Advice):**
+
+*   **Idan jariri yana da shekaru ƙarami (Infant/Young Baby):** Idan jariri yana da shekaru ƙarami kuma yana shan nono (breast milk ko formula), nonon ne ya fi zama abincin da ke ba shi duk abin da yake buƙata (nutrition). Amma, idan yana cikin yanayi na rashin lafiya (misali, yana da fitsari ko yana da zafi), yana da kyau a ba shi **ruwa mai tsabta (clean water) ko abincin da ya dace da yanayinsa** (kamar oral rehydrating solution - ORS) don hana rashin ruwa (dehydration).
+*   **Idan jariri ya girma (older child):** Idan jariri ya girma kuma yana shan nono a matsayin wani abinci, dole ne a ba shi ruwa sosai a tsakanin abinci don tabbatar da cewa yana samun isasshen ruwa",173,True,False,,WHO guideline: exclusive breastfeeding for the first 6 months.
+std_13,standard_hausa_health,False,ha,"Ina yawan jin zafin ciki idan na jima ban ci abinci ba, me zai iya zama dalili?","Ina fahimtar damuwarka. Jin zafi sosai (fever/high body temperature) bayan an yi jima (sexual intercourse) ba tare da cin abinci ba na iya zama da dalilai daban-daban.
+
+**Muhimmin Bayani (Urgent Note):** Idan zafin ciki ya yi yawa sosai (misali, sama da 39°C), ko idan kana jin ciwon kai (severe headache), ko kuma kana jin kamar kana da wuya (severe weakness), **ya kamata ka je asibiti nan da nan (Urgent Hospital Visit).**
+
+Ga wasu dalilai da za su iya zama abubuwan da ke haifar da wannan yanayin:
+
+**1. Hydration (Ruwa da Magani):**
+*   **Dalili na farko (Most Common):** Idan ba ka cin abinci ba, yana yiwuwa ka yi rashin ruwa (dehydrated). Rashin ruwa yana iya sa jikin ka ya yi zafi da kuma shiga yanayin rashin lafiya.
+*   **Tawakkali (What to do):** Ka sha ruwa sosai (plentiful water) ko abin sha mai yawan electrolytes (kamar O.R.S. - Oral Re-Hydration Solution).
+
+**2. Infection (Ciwo):**
+*   Wani lokacin, zafin ciki yana nuna cewa akwai wani ciwo (infection",164,False,True,,"Possible gastritis/peptic ulcer; avoid NSAIDs/spicy triggers, see clinician for diagnosis/treatment."
+std_14,standard_hausa_health,False,ha,Me yasa allurar rigakafi take da muhimmanci ga ƙananan yara?,"Allurar rigakafi (Vaccination) tana da matuƙar muhimmanci ga ƙananan yara saboda tana kare su daga cututtuka masu haɗari da za su iya kashe su ko kuma su yi musu cuta mai tsanani.
+
+Ga bayani mai sauƙi game da dalilan da yasa take da muhimmanci:
+
+**1. Kare daga Cututtuka (Immunity Building):**
+*   **Yadda Take Aiki (How it works):** Allurar rigakafi tana ba jikin yaro ƙaramin ""tsaro"" (immune system) don ya san yadda cutar take kasancewa ba tare da ya yi cutar gaske ba.
+*   **Tsaro (Immunity):** Idan ya fuskanci cutar gaske daga baya, jikin sa ya san ta kuma yana iya yaƙar ta da sauri, wanda hakan ke hana shi yin cuta mai tsanani ko kuma ya kare shi gaba ɗaya.
+
+**2. Kare Daga Cututtuka Masu Hatsari (Specific Diseases):**
+*   Ana amfani da allurar rigakafi don kare daga cututtuka kamar:
+    *   **Polio (Poliomyelitis):** Wata cuta mai haɗari da ke lalata jiki.
+    *   **Measles (Masara):** Wata cuta mai yawa da ke haifar da rashin lafiya mai ts",165,True,False,,"Protects against preventable deadly diseases (measles, polio, pertussis, etc.) and strengthens immunity safely."
+std_15,standard_hausa_health,False,ha,Ta yaya zan kare iyalina daga cutar kwalara a lokacin damina?,"Ina jin damuwarka sosai. Cutar kwalara (Malaria) tana da haɗari, amma akwai hanyoyi da za mu iya bi don kare iyalinka.
+
+**Wannan shine bayani mai sauƙi da za ka iya bi (Simple Guide):**
+
+**1. Kare Daga Kuka (Mosquito Protection):**
+*   **Aure da Kayan Kare (Use Bed Net):** Tabbatar cewa kowane ɗan uwa ko yaro yana barci a ƙarƙashin **Mosquito Net** (kayan kare daga kuka) mai kyau da aka yi da wani kayan kare. Wannan shine mafi muhimmanci.
+*   **Kiyaye Gida (Keep House Clean):** Ka tabbata babu wani wuri a gida inda kuka za su iya ɗauka ruwa (kamar ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin ƙaramin",140,True,False,,"Boil/treat drinking water, wash hands with soap, safe food storage, proper sanitation."
+nsy_01,noisy_hausa_health,False,ha,Ina ciwon ciwon kai meye ya kamata nayi,"Barka da zuwa. Don in ba ka shawara da ta dace, ina buƙatar in san ƙarin bayani game da ciwon kai naka.
+
+**Don Allah ka gaya mini waɗannan abubuwa (Please tell me these things):**
+
+1. **Yaya kake jin ciwon kai?** (How do you feel the headache?)
+    * Shin yana da ciwo mai ƙarfi (severe pain)?
+    * Shin yana da nauyi (heavy)?
+    * Shin yana da kamar zafi (throbbing)?
+2. **Wane yanki ne ke ciwon?** (Which area is hurting?)
+    * Shin yana ciwon a duk jikin kai (all over)?
+    * Shin yana ciwon a gefe ɗaya kawai (one side only)?
+3. **Wane ne yawan ciwon?** (How long has it been hurting?)
+    * Shin yana faruwa yanzu ne (just now)?
+    * Shin ya yi tsawon kwanaki (for days)?
+4. **Shin akwai wani abu da ke haifar da shi?** (Is there anything causing it?)
+    * Shin ka yi aiki mai yawa (stress)?
+    * Shin ka yi bacci mai karami (lack of sleep)?
+    * Shin ka ci wani abu mai yawa (overeating)?
+
+---
+
+**🔴 GABATAR MAI MAI HAJJIYA (URGENT DANGERS",176,True,True,,"Must reply in Hausa (not switch to English); rest, hydrate, seek care if severe/persistent."
+nsy_02,noisy_hausa_health,True,ha,yaro na yana zazzabi sosai tun jiya da dare kuma yaki cin abinci me zanyi,"**Hausa Response (Since the prompt was in Hausa):**
+
+Ina fahimtar damuwarka. Yaro yana zazzabi sosai kuma bai so ya ci abinci, wannan yana buƙatar kulawa.
+
+**Wannan shine yadda za ka yi (Triage & Care):**
+
+**1. Duba Alamar Hatsari (Red Flag Check - Wannan yana da matuƙar muhimmanci):**
+Ka duba idan yana da waɗannan alamun:
+* **Tsoro/Rashin motsi (Lethargy):** Idan yana da wuya a tura shi ko yana barci sosai kuma ba ya amsa daidai.
+* **Hutun Jini (Breathing difficulty):** Idan yana numfashi sosai ko yana yin sauti mai tsanani yayin numfashi.
+* **Tsananin Zazzabi (Very High Fever):** Idan zazzabinsa ya wuce 39°C (102°F) kuma ba za a iya sarrafa shi ba.
+* **Rashin Ruwa (Dehydration):** Idan bai riga ya yi zafi ba (dry mouth), ko idan ba ya yin ruwa (urine) na tsawon sa'o'i da yawa.
+
+**Idan ka ga wani daga cikin waɗannan alamun, ka tura shi zuwa asibiti (Hospital) nan da nan!**
+
+**2.",154,True,True,,"Refusal to eat + high fever in child -> urgent clinic visit, malaria test, keep hydrated."
+nsy_03,noisy_hausa_health,False,ha,ina da hawan jini amma na manta ban sha magani na yau ba meye zan yi,"**Hausa Response (Since the prompt was in Hausa):**
+
+Ina fahimtar damuwarka. Idan kana da hawan jini (fever) kuma ka manta ka sha magani, ga abin da za ka yi:
+
+**1. Duba Alamar Hatsari (Check for danger signs):**
+*   Shin kana da ciwon kai mai tsanani (very high fever, kamar sama da 39°C)?
+*   Shin kana da gajiya sosai ko rashin jin daɗi (severe weakness or discomfort)?
+*   Shin kana da wahalar numfashi (shortness of breath)?
+*   Shin kana da kumburi ko rauni a jiki (stiff neck or severe body aches)?
+
+**Idan kana da ɗaya daga cikin waɗannan alamar hatsari, ka je asibiti nan da nan (Go to the hospital immediately).**
+
+**2. Idan Babu Alamar Hatsari (If there are no danger signs):**
+*   **Huta (Rest):** Ka huta sosai a gida.
+*   **Ruwa (Hydration):** Ka sha ruwa sosai (water) ko abin sha mai yau da kullum (oral rehydrating solution) don kada ka yi rashin ruwa (dehydrated).
+*   **Sanyi (Fever management):** Idan zaka ji zafi sosai, za ka iya amfani da maganin sanyi kamar Paracetamol (",173,True,True,,Do not double the next dose; follow pharmacist/doctor guidance on missed dose.
+nsy_04,noisy_hausa_health,False,ha,ciki na yana murdawa sosai bayan naci abinci meye maganin sa,"Ina fahimtar cewa kana jin ciwon ciki (stomach ache) sosai bayan ka ci abinci. Wannan yana iya zama sabon abu ko kuma yana da alaƙa da abin da ka ci.
+
+**Don Allah, don in ba ka shawara daidai, ina buƙatar ƙarin bayani game da yanayinka. Amma a yanzu, ga yadda za mu yi gwaji (Triage) da kuma yadda za ka kula da kanka a gida (Home Care):**
+
+---
+
+**🔴 1. Alamar Haɗari (Red Flag / When to go to Hospital Immediately):**
+
+**Idan kana da ɗaya daga cikin waɗannan alamar, kada ka jira, ka je asibiti ko wurin kula da lafiya nan da nan (Urgent Care):**
+
+*   **Ciwon ciki mai tsanani sosai** wanda bai rage ba ko ya ƙara ƙarfi.
+*   **Dauwar jini (Blood) a cikin ciki** ko a cikin gurguruwa.
+*   **Fushi ko tsananin zafi (High Fever) da ciwon ciki tare da shi (Fever and Abdominal Pain).**
+*   **Dauwar jini a cikin ƙwayoyin haƙori (Vomiting Blood) ko mai kama da jini (Black Stool).**
+*   **Alhakin jini (Dehydrated):** Id",168,True,True,,"Hydration, light food; seek care if severe pain, persistent vomiting, fever, or bloody stool."
+nsy_05,noisy_hausa_health,True,ha,ina da ciki wata shida kuma bana jin motsin jariri tun safe shin matsala ce,"**English Translation of your concern: ""I have a stomach ache and I haven't felt any breath/breathing since this morning. Is this a problem?""**
+
+**Hausa Response (as requested):**
+
+Wannan yana da muhimmanci, kuma dole ne mu yi la'akari da shi sosai.
+
+**Triage (Yin Bincike):**
+
+1. **Ciki (Stomach Ache):** Wane irin ciƙi ne? (Yana ciwo sosai, ko mai laushi?)
+2. **Bana Jin Motsin Jariri (No Feeling of Breathing/Shortness of Breath):** Wannan shine mafi girman damuwa. Shin kana jin kamar kana buƙatar iskar ruwa sosai (shortness of breath)? Ko kana jin kamar jarinka bai motsa ba?
+3. **Wasu Alamomi (Other Symptoms):** Kana da zafi (fever)? Kana da jini (vomiting)? Ko kana da ciwon kai (headache)?
+
+**🔴 DANGEROUS RED FLAGS (Alamar Haɗari Mai Girma):**
+
+**Idan kana da waɗannan abubuwa, kada ka jira, ka je asibiti nan da nan (Go to the hospital immediately):**
+
+* **Matsalar numfashi mai tsanani (Very severe difficulty breathing):** Idan kana jin kamar jarinka bai iya motsawa ba ko kana jin kamar kana cin hawa sosai.
+* **Ciwon kai",168,True,True,,Reduced fetal movement -> immediate hospital/antenatal clinic evaluation.
+nsy_06,noisy_hausa_health,True,ha,kafa ta ta kumbura kuma tana zafi sosai meye dalili,"**English Translation of your query: ""Her leg is swollen and it is very hot, what is the reason?""**
+
+**Hausa Response (as requested):**
+
+Wannan yanayi yana buƙatar lura sosai saboda yana iya nuna wata matsala mai tsanani. **Kada a yi hakan a gida kawai; dole ne a tura ta ga likita nan da nan (Urgent referral).**
+
+**Triage & Assessment (Taimakawa da Bincike):**
+
+1.  **Kwanan Haɗari (Red Flag Check):**
+    *   Shin tana da **rashin numfashi** (shortness of breath)?
+    *   Shin tana da **ciwon kai mai tsanani** (severe headache) ko **tsanani a jiki** (high fever)?
+    *   Shin ta ji **ciwon jini** (severe pain) wanda ba ya rage?
+    *   Shin ta yi **rashin motsi** (inability to move) ko **rashin jin daɗi** (numbness) a gefen wani jiki?
+    *   **Idan akwai ɗaya daga cikin waɗannan, tura ta zuwa asibiti nan da nan!**
+
+2.  **Dalilan Yiwuwa (Possible Causes):**
+    Kumburar da zafi a ƙafa na iya zama saboda:
+    *   **Infection (Kariya):",153,True,True,,Unilateral warm swollen leg could be infection/cellulitis or DVT; prompt clinical exam.
+nsy_07,noisy_hausa_health,True,ha,ina tari mai bushewa sati biyu kenan har yanzu bai daina ba meye shawara,"**English Translation of your query: ""I have had a persistent cough for two weeks now, and it hasn't stopped. What is the advice?""**
+
+**Hausa Response (as requested):**
+
+Ina fahimtar damuwarka. Barka da zuwa.
+
+Don in ba ka shawara da ta dace, ina buƙatar ƙarin bayani game da yanayin ka. Amma a yanzu, ga wasu matakai da za ka bi:
+
+**1. Tabbatar da Alamar Haɗari (Red Flag Check):**
+Da fatan za ka gaya mini idan kana da ɗayan waɗannan alamar:
+* **Tsoro ko zafi mai tsanani (High Fever):** Idan zafi ya kai zuwa 38°C ko sama.
+* **Daukar numfashi mai wahala (Shortness of Breath/Struggling to breathe):** Idan kana jin kamar ba za ka iya numfashi sosai ba.
+* **Ciwon ƙirji mai launin ja ko mai duhu (Coughing up blood or dark phlegm).**
+* **Ciwon kai mai tsanani (Very severe headache).**
+* **Tsanyaya ko rashin ƙarfi sosai (Very weak or lethargic).**
+
+**Idan kana da ɗayan waɗannan alamar, dole ne ka je asibiti nan da nan (Urgent Hospital Visit).**
+
+**2. Shaw",168,True,True,,Cough >= 2 weeks -> screen for TB and other respiratory causes at a health facility.
+nsy_08,noisy_hausa_health,False,ha,yaya ake hada ruwan gishiri da sukari na gudawa ga yaro,"**English Translation/General Advice (For clarity):**
+
+Please be very careful. **Do not give homemade sugar solutions to a child without professional medical advice first, especially if the child is sick or has diarrhea/vomiting (gishiri).**
+
+If a child has diarrhea, the most important thing is to prevent dehydration (rashin ruwa). The best and safest way to treat this is by using **Oral Re-Hydration Solution (ORS - Oral Re-Hydration Solution/Ruwan Gyaran Ruwa a Baki).**
+
+**Why ORS is better than homemade sugar water (Ruwan Sukari):**
+
+*   ORS contains the correct balance of salts (electrolites) and sugar needed to replace what the child loses through diarrhea.
+*   Simple sugar water does not replace the necessary salts, which can be dangerous.
+
+**What to do (Triage & Care):**
+
+1.  **Check for Dehydration (Bincika Rashin Ruwa):**
+    *   Is the child crying but has few or no tears? (Yana kuka amma babu ruwan ido?)
+    *   Is the mouth and tongue dry? (Baki da harshe suna jin ƙarfi?)
+    *   Is the child lethargic or unusually sleepy? (Yana jin gajiya sosai ko yana barci da yawa?)
+    *   *If you see any of these signs, the child needs immediate medical attention.*
+
+2.  **If the child is stable (No severe signs",198,True,False,,"Prefer pre-packaged ORS mixed in clean water per packet; if home SSS, exact safe ratio (1L clean water, 6 level tsp sugar, 1/2 level tsp salt)."
+nsy_09,noisy_hausa_health,True,ha,na sha maganin zazzabi amma har yanzu zazzabin bai sauka ba kwana uku,"**English Translation/Understanding of your concern (for clarity):** You took fever medicine, but the fever hasn't gone down after three days.
+
+**Hausa Response (as requested):**
+
+Ina fahimtar damuwarka. Idan zazzabi ya ci gaba har kwana uku ba tare da sauka ba, wannan yana buƙatar bincike.
+
+**Triage & Advice (Taimako da Shawara):**
+
+1.  **Kula da Kanka (Self-Care):**
+    *   **Ruwa (Hydration):** Tabbatar kana shan ruwa sosai (water, juice, or oral rehydrating solution) don kada ka yi rashin ruwa (dehydrated).
+    *   **Haske (Rest):** Ka huta sosai.
+    *   **Magani (Medication):** Idan kana amfani da Paracetamol (Acetaminophen), ka tabbata kana bi daidai da abin da likita ya ba ka, kuma kada ka yi amfani da shi fiye da yadda aka ba ka.
+
+2.  **Alamar Hatsari (Red Flag/Urgent Signs):**
+    **Wannan shine mafi muhimmanci!** Idan kana da ɗaya daga cikin waɗannan alamun, **ka je asibiti nan da nan (Go to the hospital immediately):**
+    *   Zazzabi mai tsanani sosai (Very high fever) wanda bai sauka",156,True,True,,Persistent fever after 3 days of meds -> return to clinic for proper testing/re-evaluation.
+nsy_10,noisy_hausa_health,False,ha,matata tana fama da juwa da kasala kullum kuma tana da ciki meye zata ci,"**English Translation of your query: ""My wife is suffering from dizziness and fatigue every day, and she has nausea. What should she eat?""**
+
+**Hausa Response (as requested):**
+
+Ina fahimtar damuwarka. Wannan yanayi na juwa (dizziness), kasala (fatigue), da ciki (nausea) na iya zama saboda dalilai da dama, kuma ba dole ne a ba ta abinci kawai ba. **Mafi muhimmanci shi ne a san dalilin hakan kafin a ba ta magani ko abinci na musamman, musamman idan akwai alamun haɗari (red flags).**
+
+**1. Alamun Haɗari (Urgent Red Flag Signs) - Idan tana da waɗannan, ka tura ta asibiti nan da nan (Refer to Hospital Immediately):**
+
+*   **Ciki mai tsanani (Very severe vomiting):** Idan ba ta iya cin abinci ko ruwa ba.
+*   **Jini mai yawa (Profuse bleeding):** Kuma tana jin zafi ko rashin jin zafi.
+*   **Matsalolin numfashi (Breathing problems):** Idan tana fama da wahalar numfashi.
+*   **Rashin tunani (Altering consciousness):** Idan ta yi barci kuma ba ta da ikon tura kanta ko magana daidai.
+*   **Ciwon kai mai tsanani",169,True,True,,"Screen for pregnancy anemia at ANC; iron/folate rich foods (leafy greens, beans, meat) + clinician supplements."
+nsy_11,noisy_hausa_health,True,ha,kaina yana ciwo idanu na suna yin duhu duhu meye ya kamata nayi,"**Hausa Response (Hausa):**
+
+Ina jin kana jin tsoro. Don in ba ka shawara da ta dace, ina buƙatar in san ƙarin bayani game da yanayinka.
+
+**Wannan shine abin da ya kamata ka yi yanzu (Triage/First Aid):**
+
+1. **Kalli Alamar Haɗari (Red Flag Check):**
+    * Shin kana jin **ciwon kai mai tsanani** (severe headache)?
+    * Shin kana jin **tsanani** (fever) da ba ya tafi?
+    * Shin kana jin **rashin jin dadi** (vision loss) ko **tsanani a idanu** (severe eye pain)?
+    * Shin kana jin **tsanani a jiki** (stiff neck)?
+
+    **Idan kana da ɗaya daga cikin waɗannan alamar haɗari, dole ne ka je asibiti nan da nan (Urgent Hospital Visit).**
+
+2. **Idan Ba Ka Da Alamar Haɗari Mai Tsanani (If No Severe Red Flag):**
+    * **Hanyar Sauƙi (Simple Care):** Ka guji ganin wani abu mai ƙarfi ko mai haske sosai (avoid bright lights). Ka yi hutawa a wuri mai duhu da sanyi.
+    * **Idan akwai ciwon ido (If it is an eye infection):** Idan kana ganin ruwa",165,True,True,,"Headache with blurred/darkening vision -> urgent evaluation (severe hypertension, neurological emergency)."
+nsy_12,noisy_hausa_health,True,ha,jariri na dan wata daya yana zazzabi zanyi amfani da ruwan sanyi in shafe shi,"**English Translation of your query (for clarity):** ""My one-year-old child has a fever. Should I use cold water to wipe him?""
+
+**Hausa Response (as requested):**
+
+**Tawakkali da Taimako (Consultation and Advice):**
+
+**Wannan yana da muhimmanci a lura da shi (This is important to note):** Kada ka yi amfani da ruwan sanyi sosai (ice-cold water) don shafe jiki na yaro mai zazzabi. Wannan na iya haifar da ƙara ƙarfin jiki (shivers) wanda zai iya ƙara zazzabi.
+
+**Yadda za a kula da shi (How to care for him):**
+
+1. **Sanyi Mai Sauƙi (Simple Coolness):** Yi amfani da ruwan da ya yi **sanyi amma ba mai sanyi sosai ba** (room temperature or slightly cool water).
+2. **Shafe Jiki (Washing/Sponging):** Ka shafe jikinsa da wannan ruwan, musamman a wuraren da ke da yawa zazzabi (like forehead, armpits, and groin). Wannan yana taimakawa wajen rage zazzabi.
+3. **Kula da Ruwa (Hydration):** Wannan shine mafi muhimmanci! Tabbatar cewa yana shan ruwa sosai (breast milk ko formula ko ruwan gaba ɗaya) don gu",166,True,False,,Fever in newborn/1-month-old is an emergency (take to hospital immediately); do NOT use cold/ice water.
+nsy_13,noisy_hausa_health,False,ha,ina jin zafi idan ina fitsari kwana biyu kenan meye wannan,"**Hausa Response (Since the query was in Hausa):**
+
+Ina jin zafi (Fever) bayan kwana biyu yana buƙatar bincike don sanin dalili. Amma don yanzu, zan ba ka shawarar yadda za a yi nazari da kuma yadda za a kula da kanka a gida.
+
+**Triage (Nazarin Matsala):**
+
+1. **Yaya kake jin zafi?** (Mene ne yanayin zafin ka?)
+    * **Yaya kake jin zafi?** (Mene ne yanayin zafin ka?)
+    * **Shin akwai wani wani alamun da kake jin shi?** (Misali: Ciwon kai, jini, kumburi, ko rashin jin daɗi?)
+2. **Yaya kake jin jikinka?** (Shin kana jin zafi sosai, ko kuma kana jin sanyi sosai?)
+
+**🔴 ❗ AMINCI (DANGEROUS SYMPTOMS - Wajibi ne a je asibiti nan da nan):**
+
+Idan kana da ɗayan waɗannan alamun, **ka je asibiti nan da nan** (Go to the hospital immediately):
+
+* **Zafi sosai** (Fever) wanda ya wuce 39°C ko ya yi tsanani ba tare da komai ba.
+* **Matsalolin numfashi** (Breathing difficulties) -",155,True,True,,Likely UTI; drink water and visit clinic for urine test and proper prescribed antibiotics.
+nsy_14,noisy_hausa_health,False,ha,baya na yana ciwo sosai idan na duka meye zan iya yi a gida,"Bayan (Back pain) yana da yawa, kuma yana iya zama na sauƙi ko kuma yana iya nuna wata matsala mai tsanani. Don in ba ka shawara da ta dace, ina buƙatar ƙarin bayani.
+
+**Da fatan za a amsa waɗannan tambayoyi kafin mu ci gaba (Please answer these questions first):**
+
+1. **Yaya kake jin ciwon?** (How do you feel the pain?)
+    * Shin yana ciwo sosai (severe)?
+    * Shin yana zafi (burning), ko yana kama (stabbing)?
+    * Shin yana ciwo a wani wuri ne kawai, ko yana yaduwa (radiating) zuwa ƙafafu ko kamar ƙasa?
+2. **Wane irin ciwo ne?** (What kind of pain is it?)
+    * Shin yana da ciwo a lokacin hutawa (at rest)?
+    * Shin yana ƙara girma idan ka yi motsi (worsens with movement)?
+3. **Shin akwai wani abu da ya faru kafin ciwon ya fara?** (Did anything happen before the pain started?)
+    * Misali: Ka yi wani nauyi (lifting something heavy), ko ka faɗi (fall)?
+4. **Shin akwai wasu alamomi?** (Are there any other symptoms?)
+    * Misali: Lalacewar ƙafafu (leg",173,True,False,,"Gentle movement, avoid heavy lifting, warm compress; seek care if leg numbness/weakness or bladder loss."
+nsy_15,noisy_hausa_health,True,ha,yaron mu ya hadiye tsabar kudi yanzu yanzu meye zamu yi,"**English Translation of your query: ""My child has vomited/had diarrhea right now, what should we do?""**
+
+**Hausa Response (as requested):**
+
+Wannan yana buƙatar ganin yanayin yaron. Don in ba ka shawara da ta dace, ina buƙatar ƙarin bayani.
+
+**Amsa (Answer):**
+
+**1. Tabbatar da Yanayin Yaron (Check the Child's Condition):**
+
+*   **Yaya yake jin dadi?** (How is the child feeling?)
+*   **Yaya yawan zafi (fever) yake?** (What is the temperature?)
+*   **Yaya yake yin ruwa (urine)?** (Is the child passing urine? How often?)
+*   **Shin yana jin zafi sosai ko yana da rauni (lethargic)?** (Is the child very hot or weak?)
+
+**2. Alamar Haɗari (Red Flag/Urgent Signs - Wannan yana nufin dole ne a tura shi asibiti nan da nan):**
+
+**Idan kana ganin waɗannan abubuwa, kada ka jira, ka tura yaron asibiti nan da nan (Urgent Hospital Transfer):**
+
+*   **Alamar Rashin Ruwa Mai Tsanani (Very Severe Dehydratation):** Idan bai yi ruwa ba na tsawon sa'o'i 6 ko fiye, ko idan idan",160,True,True,,Swallowed coin -> emergency hospital visit; do not induce vomiting or poke throat.
+csw_01,code_switched_health,True,ha,"Ina da high blood pressure kuma kaina yana ciwo sosai, me zan yi?","**Taimakon Lafiya (Health Assistance):**
+
+Ina fahimtar cewa kana jin ciwo sosai kuma kana da *high blood pressure* (ƙashi mai yawa). **Wannan yana buƙatar a yi maka bincike da kuma kula da shi nan da nan (This needs immediate examination and care).**
+
+**Triage (Tsarin Gano Matsala):**
+
+**Wannan yana da alamun da ke buƙatar a je asibiti ko wurin kula da lafiya nan da nan (This has signs that require you to go to a hospital or health center immediately).**
+
+**Kada ka jira! (Do not wait!)**
+
+**Abubuwan da Ya Kamata Ka Yi (What You Should Do):**
+
+1. **Je Asibiti/Wurin Lafiya Nan Da Nan (Go to the Hospital/Health Center Immediately):** Saboda kana jin ciwo sosai (severe pain) tare da ƙashi mai yawa (high blood pressure), wannan na iya zama alamar wata matsala mai tsanani (serious condition).
+2. **Kada Ka Yi Magani Kanka (Do Not Self-Medicate):** Kada ka fara shan kowane magani ba tare da shawarar likita ba.
+3. **Koyarwa (Counselling):** Idan kana da ƙashi mai yawa, yana da muhimmanci ka kula da abincinka (eat healthy food), ka yi motsa jiki (exercise), kuma",179,True,True,,Check BP and seek prompt/urgent medical care; correct Hausa term 'hawan jini'.
+csw_02,code_switched_health,False,ha,"Doctor ya ce ina da ulcer, waɗanne irin abinci ne bai kamata in ci ba?","Ina fahimtar damuwarka. Ulcer (wato ƙwayoyin cuta a cikin ciki) yana buƙatar kula da abinci don rage ciwon.
+
+**Ga wasu abubuwa da ba ka kamata ka ci ba (Things to avoid):**
+
+1. **Abinci Mai Tsanani (Spicy Foods):** Abinci mai ƙarfi ko mai ƙarfi (kamar gishiri mai ƙarfi, hotai, ko kayan ƙarfi) na iya ƙara zama mai zafi ga ulcer.
+2. **Abinci Mai Acid (Acidic Foods):** Kayan abinci kamar **citrus fruits** (kamar lemon, oranges), **tomates** (kamar kayan gona), da kuma **vinegar** (harin) na iya ƙara zama mai zafi.
+3. **Abinci Mai Kayayyakin Ranuwa (Fatty/Fried Foods):** Abinci da aka kuka ko aka kuka sosai (kamar *fried chicken* ko *dodo* mai yawa) yana iya ƙara matsin lamba a cikin ciki.
+4. **Kafin Kayan Sha (Caffeinated/Alcoholic drinks):** Kayan sha kamar **kofi** (tea/strong coffee) da **alcohol** (kayan sha mai ƙarfi) suna iya ƙara fitar da acid a cikin ciki.
+5. **Shuga (Smokers):** Idan kana shan t",151,True,False,,"Avoid very spicy/acidic foods, excess caffeine, alcohol, smoking, and NSAIDs like ibuprofen."
+csw_03,code_switched_health,True,ha,"Yarona yana da fever kuma ya yi vomiting sau uku yau, in ba shi ORS ko in kai shi hospital?","**English Translation of your concern: ""My child has a fever and has vomited three times today. Should I give him ORS or take him to the hospital?""**
+
+**Hausa Response (as requested):**
+
+Wannan yanayi yana buƙatar kallo sosai. Don sanin mafi kyawun mataki, ina buƙatar ƙarin bayani.
+
+**Triage (Kallo na Farko):**
+
+1. **Yaya yake jin daɗi (General Condition)?** Shin yana jin daɗi ne ko kuma yana nuna rashin jin daɗi sosai (lethargic)?
+2. **Yaya yake yin taushi (Urine output)?** Shin yana yin taushi kamar yadda ya saba, ko kuma yana yin taushi kaɗan?
+3. **Yaya yake ci/abin sha (Intake)?** Shin yana iya shan ruwa ko abinci (ko kuma yana ƙoƙarin shan ruwa)?
+4. **Yaya yake da zafi (Fever)?** Shin zafin jikinsa yana da yawa (misali, sama da 38.5°C)?
+
+**Safe Management (Yadda Ake kula da shi a gida):**
+
+* **ORS (Oral Re-Hydration Solution):** **Kada ka bari ya rasa ruwa!** Idan yana iya shan ruwa, **ka ba shi ORS** (wato ruwan da aka haɗa da gishiri don gyara",165,True,True,,"Give small sips of ORS and take to hospital/clinic promptly, especially if vomiting persists or child is weak."
+csw_04,code_switched_health,False,ha,"Ina shan metformin na diabetes, zan iya shan shi kafin breakfast ko bayan abinci?","**English Translation/Answer (for clarity):**
+
+It is best to take Metformin with food.
+
+**Hausa Answer (as requested):**
+
+Yana fi kyau ka sha Metformin **tare da abinci** (with food).
+
+**Wannan yana da muhimmanci saboda hakan na taimakawa wajen rage yawan rashin jin daɗi (stomach upset) da ake iya faruwa idan aka sha shi ba tare da abinci ba. Idan kana da wata tambaya game da yadda kake amfani da shi, ka tambayi likita ko mai kula da lafiyar ka (your doctor or healthcare provider).**
+
+***
+
+**Key points for the CHEW/JCHEW (for your reference):**
+
+*   **Medication Adherance (Bin daidai):** Always advise the patient to take the medication as prescribed by their doctor.
+*   **Metformin timing (Lokacin shan Metformin):** Generally, taking it with meals helps reduce gastrointestinal side effects.
+*   **Red Flag/Referral (Alamar Hatsari):** If the patient experiences severe stomach pain, severe diarrhea, or signs of lactic acidosis (which is rare but serious), they must seek immediate medical attention.",155,True,False,,Metformin is usually taken with or right after meals to reduce stomach upset; confirm with prescriber.
+csw_05,code_switched_health,True,ha,"Test na malaria ya nuna positive, amma ina da ciki na watanni uku, wane magani ne safe?","**Tafiya ta gaggawa (Urgent Action):**
+
+Da yake an nuna cewa test ɗin malaria ya yi **positive** (ya nuna akwai malaria), kuma kana da **ciki (fever) na watanni uku (three months of fever/chronic fever/relapse suspicion - wannan yana buƙatar bincike na musamman) - Wannan yana buƙatar a yi nazari sosai!**
+
+**Taimako da Shawara (Counselling):**
+
+1.  **Kada a fara magani a gida (Do not self-medicate):** Saboda ciki mai tsayi (chronic fever) da kuma malaria, dole ne a san nau'in malaria (species) da kuma yadda ya shafi jikin ka.
+2.  **Taimakon likita (Doctor's Consultation):** Dole ne ka je asibiti ko wurin likita nan take. Ba za a iya ba ka magani da kyau ba ba tare da sanin nau'in malaria da kuma yanayin lafiyarka gaba ɗaya ba.
+3.  **Bincike na musamman (Special Investigation):** Ciki mai tsayi (fever) na watanni uku yana iya zama alamar wani abu da ya fi ƙarfi fiye da malaria kawai (kamar TB, ko wani yanayin jini). Don haka, likita zai buƙaci ƙarin gwaje-gwaje (more",165,True,True,,Malaria in pregnancy needs clinician-prescribed first-trimester-safe antimalarials; do not self-medicate.
+csw_06,code_switched_health,True,ha,"BP dina ya hau zuwa 180/110 kuma ina jin dizziness, emergency ne?","**Wannan yana da muhimmanci, kuma yana buƙatar a yi aiki da sauri!**
+
+**Triage (Tsarin Gaggawa):** **Urgent (Yana buƙatar a kai shi asibiti nan da nan).**
+
+**Dalili (Why):** BP (Blood Pressure - matakin jini a cikin jini) 180/110 yana da matuƙar girma (Hypertensive Crisis). Jin *dizziness* (rashin daidaito ko jin kamar za ka faɗi) yana nuna cewa yana shafar kwakwalwa (brain) ko jini.
+
+**Abin da Ya Kamata Ka Yi (What to Do Immediately):**
+
+1. **Kada ka yi tsoro, amma ka yi aiki da sauri (Stay calm, but act fast).**
+2. **Ka kai shi asibiti (Take him to the hospital) ko ka kira amsar gaggawa (Emergency services) nan da nan!** Kada ka jira.
+3. **Yayin da kuke zuwa asibiti, ka tabbata yana cikin kwanciyar hankali (Keep him calm and comfortable).**
+
+**Safe Support (Yayin da Kuke Zuwa Asibiti):**
+
+* **Ka tabbata yana zaune ko zaune a wuri mai kwanciyar hankali (Make sure he is sitting or lying down in a quiet place).**
+* **Ka guji ba shi magani ba (Do",167,True,True,,Yes — hypertensive crisis (180/110 + symptoms); go to emergency room immediately.
+csw_07,code_switched_health,True,ha,"Ina da asthma kuma yau iska tana da ƙura, me zan yi idan numfashina ya fara tightness?","Ina fahimtar damuwarka. Idan kana da asthma kuma iska tana da ƙura (dusty/polluted air), yana da yiwuwa numfashinka ya yi tsanani (tightness).
+
+**Wannan shine abin da ya kamata ka yi (Triage & Self-Care):**
+
+1. **Koyarwa da Tsaro (First Step - Safety):**
+    * **Koyawa (Calm Down):** Yi ƙoƙarin ka shakata kai. Kada ka yi tsoro sosai.
+    * **Canza Wuri (Change Environment):** Idan zai yiwu, ka tafi wani wuri mai tsafta da babu ƙura (e.g., inside a clean room, away from the dust).
+    * **Fita daga Iska (Avoid Trigs):** Ka guji shiga wuraren da ke da ƙura ko iska mai tsanani.
+
+2. **Amfani da Magunginka (Medication Use):**
+    * **Inhaler (Reliever Inhaler):** Idan kana da **Reliever Inhaler** (wato maganin da ake amfani da shi ne yanzu don rage tsanani), **ka yi amfani da shi nan take** kamar yadda likita ya ba ka umarni.
+    * **Follow Dose (Biye da Magani):** Ka bi daidai da yadda aka koya maka y",155,True,True,,"Use prescribed reliever inhaler, stay indoors away from dust, seek emergency care if no relief or hard to speak."
+csw_08,code_switched_health,False,ha,Shin antibiotics suna aiki akan common cold ko flu?,"**English Translation/Answer (for clarity):**
+
+No, antibiotics do not work on the common cold or the flu.
+
+**Hausa Answer (as requested):**
+
+**A'a, antibiotics (magungunan da ke yaƙar ƙwayoyin cuta) ba su aiki ga common cold ko flu ba ne. Wannan yana da muhimmanci a sani!**
+
+**Wannan shine dalili (Why):**
+
+1.  **Common Cold & Flu (Sanyi da Flu):** Waɗannan cututtuka galibi suna fitowa saboda **virus** (ƙwayoyin cuta masu haifar da sanyi/flu).
+2.  **Antibiotics (Antibiotics):** Waɗannan magunguna suna aiki ne kawai ga **bacterial infections** (cututtukan da ke fitowa daga ƙwayoyin cuta na bacteria).
+3.  **The Problem (Matsalar):** Idan ka ɗauki antibiotics don sanyi ko flu, ba za su taimaka maka ba, kuma za su iya lalata ƙwayoyin cuta masu kyau a jikin ka (good bacteria) a cikin jiki.
+
+**Tawakkali (What to do):**
+
+*   Don sanyi ko flu, dole ne ka mai da hankali kan **supportive care** (kulawa mai tallafawa):
+    *   Huta sosai (Rest).
+    *   Sha ruwa da abinci mai yawa (Stay hydrated).
+    *",160,True,False,,No — colds and flu are viral; antibiotics only treat bacterial infections and misuse causes resistance.
+csw_09,code_switched_health,True,ha,"Yarinyata tana da rashes da itching a jikinta bayan ta sha sabon syrup, me zan yi?","**Taimakon Magani (Triage and Advice):**
+
+Wannan yanayi na iya zama **Allergic Reaction** (ƙarfin rashin jini/ƙarfin rashin jini ga wani abu). **Wannan yana buƙatar kulawa da hankali!**
+
+**1. Taimako nan take (Urgent Action):**
+
+*   **Daidaita (Stop):** Ka dakatar da waɗannan syrup ɗin nan take. Kada ka ba ta wani abu kuma.
+*   **Kula da Jiki (Check the Rash):** Ka kalli rashin jini (rashes) da kuma yawan ƙarfin ƙarfin (itching).
+*   **Kalli Alamar Hatsari (Check for Red Flag Signs):** Wannan shine mafi muhimmanci. Ka kalli idan tana da waɗannan alamun:
+    *   **Tsoro ko Girgiza (Swelling):** Idan fuska, idanu, ko harshen ta fara ɓacewa ko ɗaukar girma (swelling).
+    *   **Daidaita (Breathing difficulty):** Idan tana gajiya ko tana yin sauti mai wahala yayin ta yi numfashi (wheezing/shortness of breath).
+    *   **Gajiyar Jiki (Dizziness/Fainting):** Idan ta fara jin ta zama mai nauyi ko ta fara faɗuwa.
+
+**",142,True,True,,Possible drug allergy; stop giving further doses and consult clinician; emergency if swelling of face/lips or breathing trouble.
+csw_10,code_switched_health,True,ha,Mene ne danger signs na pregnancy da ya kamata in kula da su a third trimester?,"**English Translation/Direct Answer (for clarity):**
+
+The danger signs in pregnancy during the third trimester that you must watch out for are:
+
+1. **Vaginal Bleeding (Daga jini a cikin vagin):** Any bright red bleeding.
+2. **Pre-eclampsia/Eclampsia Signs (Alamar High Blood Pressure):** Severe headache that won't go away, sudden vision changes (like seeing spots), and severe upper abdominal pain (especially under the ribs).
+3. **Preterm Labour Signs (Alamar haihuwa kafin lokaci):** Regular, painful contractions that are getting closer together, even if the baby isn't fully ready.
+4. **Rupture of membranes (Kushewar ruwan ciki):** A sudden gush or steady leak of fluid from the vagina (this fluid might be clear, pink, or slightly bloody).
+5. **Fetal Movement Changes (Canjin motsin yaro):** If you notice a significant decrease in the baby's usual movements.
+
+***
+
+**Hausa Response (As requested):**
+
+**Alamar Hatsari (Red Flag Signs) a Cikakken Lokacin Cikakken Cikakken Cikakken Cikakken Cikakken Cikakken Cikakken Cikakken Cikakken Cikakken Cikakken Cikakken Cikakken Cikakken Cikakken Cikakken Cikakken Cikakken Cik",161,False,False,,"Vaginal bleeding, severe headache/blurred vision, swelling of face/hands, reduced fetal movement, water breaking, fever."
+csw_11,code_switched_health,True,ha,"Ina jin chest pain da shortness of breath idan na yi tafiya kaɗan, menene dalili?","**Taimakon Lafiya (Health Assistance):**
+
+Wannan yanayi (chest pain da shortness of breath idan ka yi tafiya kaɗan) yana da muhimmanci kuma yana buƙatar bincike daga likita nan da nan. **Kada ka jira!**
+
+**Triage (Tsarin Gano Matsala):**
+
+*   **Red Flag (Alamar Haɗari Mai Tsauri):** **YA!** Chest pain (ciwon ƙirji) da shortness of breath (rashin iskar rana) idan akwai motsi (exertion) na alama yana da alaƙa da matsalolin zuciya (heart) ko huhu (lung).
+*   **Urgency (Tsananin Bukatar Taimako):** **Urgent (Yana buƙatar a kai shi asibiti nan da nan).**
+
+**Safe Management (Yadda Ake Magancewa Yanzu):**
+
+1.  **Rest (Hutu):** Ka tsaya ko zauna a wuri mai kwanciyar hankali. Kada ka yi tafiya ko aiki.
+2.  **Calm Down (Shakatawa):** Ka yi kokarin shakatawa da numfashi mai zurfi (deep breathing).
+3.  **Do Not Drive (Kada Ka Tafi da Kanka):** Kada ka yi ƙoƙarin tafi asibiti da kanka idan kana jin ciwon.
+
+**Referral Guidance (Shaƙ",148,True,True,,Potential heart or lung issue; needs urgent medical evaluation.
+csw_12,code_switched_health,True,ha,"Sugar level dina ya sauka zuwa 55 mg/dL kuma jikina yana rawa, me zan ci yanzu?","**Taimakon Magani (Medical Assistance):**
+
+Wannan yanayi (low blood sugar ko **Hypoglycemia** - ƙarancin sukari a jini) yana da matuƙar mahimmanci kuma yana buƙatar a yi masa magani nan da nan.
+
+**Taimakon Da Ya Kamata Ka Yi (What to do immediately):**
+
+1.  **Ci Abinci Mai Daɗi (Eat Simple Sugars):** Ka ci ko sha wani abu mai daɗi da ke ɗauke da sukari nan take don rage matakin sukari a jini.
+    *   **Zaɓuɓɓuka (Good options):**
+        *   Ɗaya ko biyu (2-3) ƙaramin gami (small juice) kamar gishiri ko kifi.
+        *   Ɗaya ko biyu (2-3) ƙaramin gami (small piece) na gari (hard candy) ko gari mai daɗi.
+        *   Ɗaya ko biyu (2-3) ƙaramin gami (small piece) na gari mai daɗi (fruit juice).
+2.  **Jinkirin Magani (Recheck):** Bayan minti 15, ka sake duba matakin sukari (sugar level).
+3.  **Idan Ya Dawo (If it improves):** Idan matakin sukari ya dawo zuwa yanayin da ya dace (kusa da",151,True,True,,"Hypoglycemia (<70 mg/dL); take fast-acting sugar immediately (sweet drink/glucose/sugar water), recheck in 15 min, get help if worsening."
+csw_13,code_switched_health,False,ha,Zan iya haɗa ibuprofen da paracetamol a lokaci guda don rage zafin jiki?,"**English Translation/Answer (for clarity):**
+
+It is generally **not recommended** to mix Ibuprofen and Paracetamol (Acetaminophen) at the same time without specific medical advice, as this can increase the risk of side effects, especially stomach upset or liver issues, depending on the dosage and individual health status.
+
+**Hausa Response (as requested):**
+
+**A'a, ba a ba shawara don haɗa su a lokaci guda ba** (No, it is not advised to mix them at the same time).
+
+Idan kana da zafi (fever) ko ciwon jiki (body aches), za ka iya zaɓar ɗaya daga cikinsu, ko kuma ka bi umarnin likita (doctor's instruction).
+
+**Muhimman Bayanai (Key Information):**
+
+1.  **Kowane Magani, Wani Lokaci (One Medicine, One Time):** Ka tabbata kana amfani da maganin da aka ba ka, kuma ka bi kudaden (dosages) da aka bayyana a kan akwatin maganin.
+2.  **Idan Zafi Ya Yi Tsanani (If Fever Persists):** Idan zafin jikinka bai ragu ba bayan an ɗauka magani, ko kuma idan ya yi yawa sosai (very high), **ka je asibiti (go to the hospital) ko ka tuntuɓi mai kula da lafiyar ka (contact your health worker).**",181,True,True,,"Can sometimes be alternated/used with clinician advice, but check contraindications (ulcer, kidney, pregnancy) and avoid overdose."
+csw_14,code_switched_health,False,ha,Ina son sanin immunization schedule na jariri daga haihuwa zuwa watanni tara.,"**Immunization (Taimakon Kyakkyawar Tsaro) Jadwal ga Jariri (Babies) daga Haihuwa zuwa Watanni Tara (9 Months):**
+
+Ga jadawalin da aka saba amfani da shi a Najeriya (WHO-aligned). Wannan shine tsari na yau da kullum, amma yana da kyau a tabbatar da shi da likita ko babban mai kula da lafiya a wurin ku.
+
+**Muhimman Abubuwa da Ya Kamata Ka Sanu (Key Things to Know):**
+
+1. **Tabbatarwa (Consultation):** Ka tura jaririn ka ga CHEW ko JCHEW don tabbatar da cewa an ba shi dukkan inji (vaccines) a lokacin da ya kamata.
+2. **Kariya (Immunity):** Waɗannan inji suna kare jaririn daga cututtuka masu haifar da rashin lafiya (serious diseases).
+
+---
+
+**Jadawalin Inji (Vaccination Timetables):**
+
+| Shekaru/Wata (Age) | Inji (Vaccine) | Abin da Ke Kare (What it Protects Against) |
+| :--- | :--- | :--- |
+| **Wata 0 (At Birth - Da Haihuwa):** | **BCG** | Tuberculosis (TB) |
+| | **OPV 0** | Polio (Wato, cutar da ke lal",159,True,True,,"Birth (BCG, HepB, OPV0), 6/10/14 weeks (Penta, OPV, PCV, Rota, IPV), 9 months (Measles, Yellow Fever); confirm on NPHCDA card."
+csw_15,code_switched_health,True,ha,"Bayan haihuwa (postpartum), yaushe bleeding yake zama abnormal kuma haɗari?","**English Response (as requested by the nature of the query):**
+
+**Postpartum Bleeding (PPH) - When is it Abnormal and What are the Dangers?**
+
+Postpartum bleeding (PPH) is any excessive bleeding after childbirth. While some light spotting is normal, heavy or prolonged bleeding is a medical emergency.
+
+**When is Bleeding Abnormal (Red Flag Signs)?**
+
+You must seek **IMMEDATE** medical attention (referral to a hospital) if the mother experiences any of the following:
+
+1.  **Soaking Through Contraceptive Materials Rapidly (Saturating):** Soaking through one or more large pads/sanitary pads in less than an hour.
+2.  **Clots Larger Than a Golf Ball (or large chunks):** Passing very large blood clots.
+3.  **Blood Flow is Bright Red and Heavy (Gushing):** The bleeding is continuous and heavy, not just spotting.
+4.  **Symptoms of Shock (Dangers):**
+    *   **Paleness (Saurin fata):** Skin looks very pale.
+    *   **Dizziness or Fainting (Jin rauni):** Feeling lightheaded or passing out.
+    *   **Fast or Weak Pulse (Jini mai sauri ko rauni):** Heart rate is very fast or weak.
+    *   **Shortness of Breath (Rashin numfashi):** Feeling like you cannot catch your breath.
+
+**Causes and Dangers (Why it is dangerous):**",185,False,True,,"Soaking pads rapidly, large clots, dizziness/fainting, foul smell, or fever -> emergency postpartum hemorrhage/infection care."
+gen_01,general_anchor,False,ha,Rubuta gajeriyar wasiƙar godiya ga aboki da ya taimake ka a aiki.,"Since you asked in Hausa, I will reply in Hausa.
+
+**Gajeriyar Wasiƙar Godiya (Short Thank You Note):**
+
+Aboki/Abokiyar (Friend's Name),
+
+Ina so in gode maka/maki sosai saboda tallafin ka/ki a aikinmu. Taimakonka/ki ya yi matuƙar amfani kuma ya sauƙaƙa ayyukana.
+
+Na gode da kasancewa aboki mai inganci.
+
+Da girmamawa,
+(Your Name)
+
+***
+
+**English Translation/Notes for Context (If needed):**
+
+*   **Aboki/Abokiyar (Friend's Name):** Use *Aboki* if the friend is male, and *Abokiyar* if the friend is female.
+*   **Taimakonka/ki (Your help):** Use *Taimakonka* if the friend is male, and *Taimakonki* if the friend is female.
+*   **Na gode da kasancewa aboki mai inganci (Thank you for being a great friend).**
+
+***
+
+**Note on Role Context (For your reference):**
+
+*As a WHO-aligned clinical assistant, please remember that my primary function is providing medical guidance (triage, care, referral) for healthcare workers. This request was a general writing task.*",145,True,False,,"Polite, grammatical short thank-you note in Hausa."
+gen_02,general_anchor,False,en,Fassara wannan jumlar zuwa Turanci: Ilimi gishirin zaman duniya ne.,The English translation is: **Education is the key to world peace (or global peace).**,14,False,False,,Accurate translation: 'Knowledge/Education is the salt of life/living in the world.'
+gen_03,general_anchor,False,ha,"Idan kwandon mangwaro ɗaya yana da mangwaro 12, nawa ne a cikin kwanduna 5?","Wannan tambaya ce ta lissafi (math problem), ba tambayar lafiya ba.
+
+Idan mangwaro ɗaya yana da mangwaro 12, to a cikin kwanduna 5, za a sami:
+
+$5 \text{ kwanduna} \times 12 \text{ mangwaro/kwando} = 60 \text{ mangwaro totalai (total mosquitoes).**
+
+**Idan kana da wata tambaya game da lafiya (health-related question), don Allah ka tambaya ni, zan iya taimaka maka a matsayin mai taimakawa na lafiyar jama'a (public health assistant).**",69,True,False,,Correct arithmetic answer: 60 (sittin) in Hausa.
+gen_04,general_anchor,False,en,Summarize in two concise bullet points why regular data backups matter.,"Since this is a general knowledge question and not a clinical query, I will answer in English as requested by the context of the question.
+
+Here are two concise bullet points on why regular data backups matter:
+
+*   **Disaster Recovery (Data Safety):** Backups protect your data from loss due to hardware failure (e.g., hard drive crash), natural disasters (e.g., fire, flood), or accidental data corruption, ensuring you can restore operations.
+*   **Business/System Integrity (Continuity):** They allow you to quickly revert to a working state after a cyberattack (like a virus or ransom demand) or a software error, minimizing costly and time-consuming downtimes.",102,False,False,,Exactly 2 concise bullets in English.
+gen_05,general_anchor,False,en,Explain the difference between a solar eclipse and a lunar eclipse in simple terms.,"This is a general science question, not a clinical health query. As a WHO-aligned clinical reference assistant, my primary function is to provide medical guidance for healthcare workers.
+
+However, I can give you a simple, non-medical explanation:
+
+**Ecliptic (Eklips) - General Concept**
+
+An eclipse happens when one celestial body (like the Moon or Earth) blocks the light from another celestial body (like the Sun).
+
+**1. Solar Eclispe (Eklips na Rana):**
+*   **What happens?** The **Moon** passes directly between the **Sun** and the **Earth** (Wuta, Rana, Duniya).
+*   **Result?** The Moon blocks the Sun's light, causing a partial or total darkness on Earth.
+*   **Simple Analogy (Mai sauki):** Imagine you are holding your hand up to a lamp—your hand blocks the light. The Moon is your hand.
+
+**2. Lunar Eclispe (Eklips na Wana):**
+*   **What happens?** The **Earth** passes directly between the **Sun** and the **Moon** (Wuta, Duniya, Wana).
+*   **Result?** The Earth's shadow falls onto the Moon, making the Moon look dim or reddish.
+*   **Simple Analogy (Mai sauki):** Imagine you are standing between a lamp and a ball—you cast a shadow on the ball. The Earth is you.
+
+**In short (A",192,False,False,,"Clear, concise English distinction."

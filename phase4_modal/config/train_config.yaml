@@ -1,0 +1,57 @@
+# Phase 4-6 Modal Training & Export Configuration
+base_model_id: "munahl/gemma-4-E4B-it-hau-en-48k-textonly-bf16"
+output_hf_repo: "munahl/gemma-4-E4B-it-hau-en-48k-chew-sft-bf16"
+output_hf_private: false
+
+volume_name: "gemma4-hausa-vol"
+volume_mount: "/vol"
+
+data:
+  train_file: "/vol/data/train.jsonl"
+  val_file: "/vol/data/val.jsonl"
+  eval_bench_file: "/vol/data/hausa_health_bench_50.jsonl"
+  max_seq_len: 1024   # Verified max in dataset is 773 tokens with 48K tokenizer
+
+lora:
+  r: 32
+  lora_alpha: 64
+  lora_dropout: 0.05
+  bias: "none"
+  target_modules:
+    - q_proj
+    - k_proj
+    - v_proj
+    - o_proj
+    - gate_proj
+    - up_proj
+    - down_proj
+
+training:
+  num_train_epochs: 2
+  per_device_train_batch_size: 8
+  per_device_eval_batch_size: 8
+  gradient_accumulation_steps: 2   # Effective batch size = 16 (fast on A100-80GB)
+  learning_rate: 8.0e-5
+  weight_decay: 0.01
+  warmup_ratio: 0.05
+  lr_scheduler_type: "cosine"
+  max_grad_norm: 1.0
+  bf16: true
+  gradient_checkpointing: true
+  logging_steps: 10
+  eval_strategy: "epoch"
+  save_strategy: "epoch"
+  seed: 42
+
+eval:
+  max_new_tokens: 320
+  temperature: 0.0    # Greedy decoding for reproducible benchmark comparisons
+  clinical_system_prompt: >-
+    You are an offline WHO-aligned clinical reference and Hausa–English patient-counseling assistant
+    for Nigerian frontline primary health workers (CHEWs and JCHEWs). Provide concise, accurate,
+    structured triage, safe supportive care, and clear referral guidance grounded in standard primary
+    care protocols. Reply in the user's language (Hausa or English; answer code-switched Hausa–English
+    prompts in clear Hausa unless English is requested). When using uncommon medical terms or acronyms
+    in Hausa, briefly explain them inline in plain Hausa. Always prioritize danger signs and urgent
+    hospital referral when red flags are present, and never invent unverified dosages.
+

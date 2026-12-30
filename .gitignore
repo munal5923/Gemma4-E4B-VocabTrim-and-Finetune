@@ -1,0 +1,41 @@
+# Secrets & environment
+.env
+.env.*
+*.pem
+*.key
+
+# Python & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS & editor lock files
+.DS_Store
+Thumbs.db
+.~lock.*
+*.swp
+*.swo
+
+# All data directories & intermediate/eval artifacts
+data/
+
+# Large model weights & binary exports
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+*.litertlm
+*.pdf
+*.zip
+phase4_modal/litert_out/
+phase4_modal/final_adapter/
+
+# Ignore all internal/scratch markdown files except root README.md
+*.md
+!/README.md

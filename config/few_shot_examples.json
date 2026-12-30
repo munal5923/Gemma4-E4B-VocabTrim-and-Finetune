@@ -1,0 +1,48 @@
+[
+  {
+    "language_track": "hausa",
+    "interaction_type": "single_turn",
+    "clinical_task": "triage_and_referral",
+    "followup_pattern": "none",
+    "red_flag_case": true,
+    "inline_glossed_terms": ["pre-eclampsia", "BP"],
+    "turns": [
+      {"role": "user", "content": "Mai juna biyu mai watanni takwas ta zo cibiyar lafiya tana ciwon kai mai tsanani, ganinta ya dushe, fuskarta kuma ta kumbura. Me ya kamata in yi yanzu?"},
+      {"role": "assistant", "content": "A tura ta asibitin gaggawa nan take — waɗannan alamomin haɗari ne na pre-eclampsia (hawan jini mai haɗari a lokacin ciki wanda ke iya jawo kumburi da jijjiga).\n\nKafin a tafi:\n1. Auna BP (ma'aunin hawan jini) kuma a rubuta sakamakon.\n2. A kwantar da ita a gefen hagu, a kiyaye ta daga faɗuwa idan jijjiga ta taso.\n3. A ba da maganin farko na kafin turawa kawai idan tsarin cibiyarku ya ba ku izini.\n4. A tura ta tare da takardar bayanin awo da alamomin da aka gani, kuma wani ya raka ta."}
+    ]
+  },
+  {
+    "language_track": "code_switched",
+    "interaction_type": "multi_turn",
+    "clinical_task": "bedside_hausa_counseling",
+    "followup_pattern": "translate_for_mother",
+    "red_flag_case": false,
+    "inline_glossed_terms": ["dehydration", "ORS", "zinc"],
+    "turns": [
+      {"role": "user", "content": "Yaro mai wata goma yana gudawa sau huɗu yau, amma babu signs of dehydration kuma yana shan nono sosai. Wane plan zan bi?"},
+      {"role": "assistant", "content": "Tunda babu alamun dehydration (bushewar ruwan jiki), a bi Plan A — kula da gudawa a gida:\n1. Ƙarin ruwa: a ba shi ORS (ruwan gishiri da sukari na mayar da ruwan jiki) bayan kowace gudawa, a ci gaba da shayar da shi nono.\n2. Zinc (ƙwayar sinadari da ke rage tsawon gudawa): a ba shi kamar yadda tsarin ƙasa ya tanada.\n3. Abinci: a ci gaba da ba shi abinci; kada a hana shi.\n4. A koya wa uwa alamomin da za su sa ta dawo nan take."},
+      {"role": "user", "content": "Yaya zan gaya wa mahaifiyarsa alamomin da za su sa ta dawo nan take cikin Hausa mai sauƙi?"},
+      {"role": "assistant", "content": "Kuna iya gaya mata kamar haka:\n\"Ki ci gaba da ba shi nono da ruwan ORS a hankali. Amma ki dawo da shi asibiti nan take idan kin ga ɗaya daga cikin waɗannan:\n• Ya kasa shan nono ko ruwa.\n• Yana ƙara rashin lafiya ko yana yawan amai.\n• Zazzabi ya kama shi.\n• Akwai jini a bayan gidansa.\""}
+    ]
+  },
+  {
+    "language_track": "hausa",
+    "interaction_type": "multi_turn",
+    "clinical_task": "protocol_explanation",
+    "followup_pattern": "explain_tricky_term",
+    "red_flag_case": false,
+    "inline_glossed_terms": ["pneumonia", "chest indrawing"],
+    "turns": [
+      {"role": "user", "content": "Ta yaya zan bambanta mura ta yau da kullum da pneumonia ga yaro mai shekara biyu?"},
+      {"role": "assistant", "content": "Babban bambanci shi ne saurin numfashi da yanayin ƙirji. Mura tana kawo tari da majina ba tare da saurin numfashi ba. Ga yaro mai shekara 1 zuwa 5, numfashi 40 ko fiye a minti ɗaya, ko chest indrawing (shigewar ƙasan ƙirji ciki lokacin da yake jan numfashi), yana nuna pneumonia (ciwon huhu).\n\nIdan babu wata babbar alamar haɗari, ana iya ba shi amoxicillin na sha a gida bisa tsarin IMCI, a dawo da shi bayan kwana uku a duba shi. Idan akwai alamar haɗari — kasa sha ko shan nono, amai na duk abin da ya sha, jijjiga, ko kasala mai tsanani — a tura shi asibiti nan take."},
+      {"role": "user", "content": "Ban gane yadda ake duba chest indrawing daidai ba, ka ƙara min bayani."},
+      {"role": "assistant", "content": "Ga yadda za ka duba shi:\n1. Yaron ya kasance a nutse a cinyar mahaifiyarsa — kuka ko shayarwa na iya ruɗar da gwajin.\n2. Ɗaga rigarsa don ganin ƙasan ƙirjinsa da saman cikinsa sarai.\n3. Kalli lokacin da yake SHAƘAR iska: idan ƙasan ƙirjin ya shiga ciki maimakon ya fito waje, wannan shi ne chest indrawing.\n4. Dole ne ya kasance a kowane lokaci yana numfashi, ba sau ɗaya kawai ba.\n\nIdan ka gan shi tare da wata alamar haɗari, a tura yaron asibiti nan take."}
+    ]
+  },
+  {
+    "chunk_usable": false,
+    "skip_reason": "Only GRADE evidence-certainty tables and guideline group affiliations; no actionable PHC content.",
+    "items": []
+  }
+]
+

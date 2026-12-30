@@ -1,0 +1,16 @@
+Benchmarking model: run_bf16_r32_final_adapter (/vol/litert/run_bf16_r32_final_adapter/model.litertlm)
+Backend                    : cpu
+Number of tokens in prefill: 512
+Number of tokens in decode : 128
+Max number of tokens       : 1024
+Cache                      : disk
+Speculative decoding       : auto
+Running warmup..
+Running iteration 1 of 1..
+----- Results -----
+Prefill speed:        147.76 tokens/s
+Decode speed:         12.69 tokens/s
+Init time:            15.1272 s
+Time to first token:  3.5440 s
+Init to first token:  21.9745 s
+

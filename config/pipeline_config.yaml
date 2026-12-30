@@ -1,0 +1,72 @@
+# Phase 2b pipeline config — Mix B (approved 2026-12-12)
+budget:
+  total_usd: 25.00
+  generation_hard_stop_usd: 22.00   # s3 refuses to submit above this cumulative projection
+  spent_ledger: data/04_batch/spend_ledger.json
+
+# Batch prices per 1M tokens (50% off). VERIFY in Stage 0 / AI Studio before Stage 4.
+pricing_batch_per_m:
+  gemini-4-neon:      {input: 1.50,  output: 7.50}
+  gemini-4-hydrogen:  {input: 0.75,  output: 3.75}
+  gemini-3.8-flash:   {input: 0.375, output: 1.875}   # intro price ends 2026-12-31 -> doubles
+pricing_standard_per_m:
+  gemini-4-neon:      {input: 3.00,  output: 15.00}
+  gemini-4-hydrogen:  {input: 1.50,  output: 7.50}
+  gemini-3.8-flash:   {input: 0.75,  output: 3.75}
+
+deadlines:
+  flash_intro_price_end: "2026-12-31"
+  flash_submit_by: "2026-12-27"
+
+models:
+  bakeoff: [gemini-4-neon, gemini-4-hydrogen, gemini-3.8-flash]
+  tier1:       {model: gemini-4-hydrogen, thinking_level: LOW}
+  tier2:       {model: gemini-4-hydrogen, thinking_level: LOW}
+  second_pass: {model: gemini-4-hydrogen, thinking_level: LOW}
+  judge:       {model: gemini-4-hydrogen, thinking_level: LOW}
+  general_hausa: {model: gemini-4-hydrogen, thinking_level: LOW}
+  free_tier_general: null
+
+plan_option_1:
+  pass1_chunks: 667          # all selected chunks on Hydrogen LOW
+  pass2_chunks: 520          # usable chunks from Pass 1, new scenarios/angles
+  pass3_dense_chunks: 350    # densest IMCI/Maternal/Malaria/NCD chunks with 3rd angle/language
+
+chunking:
+  target_min_tokens: 600
+  target_max_tokens: 950
+  overlap_tokens: 100
+  chars_per_token_estimate: 4.0
+
+# Optional per-PDF page whitelist (PDF page numbers, inclusive). Match on filename substring.
+page_ranges:
+  "WHO guidelines for malaria": [[102, 229]]   # 4.2 chemoprevention, 4.3 vaccines, 5 case management
+
+quotas:            # share of selected chunks by bucket
+  with_standing_orders:    {mnch_imci: 0.45, malaria: 0.20, standing_orders: 0.20, ncd_pen: 0.15}
+  without_standing_orders: {mnch_imci: 0.55, malaria: 0.25, ncd_pen: 0.20}
+
+generation_targets:
+  items_per_chunk: {min: 0, max: 5}
+  single_turn_share: 0.55
+  multi_turn_share: 0.45
+  multi_turn_exchanges: {two: 0.75, three: 0.25}
+  language_mix: {hausa: 0.45, code_switched: 0.30, english: 0.25}
+  followup_mix: {explain_tricky_term: 0.30, expand_step: 0.25, translate_for_mother: 0.25, summarize_checklist: 0.15, clarify_edge_case: 0.05}
+  word_limits:
+    standard: [70, 160]
+    expand_step: [80, 220]
+    summarize_checklist: [40, 90]
+
+noise:
+  share_of_hausa_and_cs: 0.38
+
+qa:
+  minhash_threshold: 0.88
+  leakage_ngram: 13
+
+split:
+  val_share: 0.05
+  group_by: section_id
+  max_seq_len: 2048
+
